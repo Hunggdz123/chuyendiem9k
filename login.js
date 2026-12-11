@@ -12,7 +12,7 @@ loginForm.addEventListener('submit', function (event) {
   const username = document.getElementById('username').value.trim();
   const password = document.getElementById('password').value;
 
-  if (username === 'bhezaihi' && password === 'zaihi4j') {
+  if (username === 'bhetara' && password === 'tara9k') {
     sessionStorage.setItem(authenticatedKey, 'true');
     window.location.replace('index.html');
     return;
